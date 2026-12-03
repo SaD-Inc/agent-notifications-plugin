@@ -1,0 +1,25 @@
+{
+  "name": "agent-notifications",
+  "displayName": "Agent Notifications",
+  "version": "1.0.0",
+  "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts ring until you answer.",
+  "author": {
+    "name": "SaD Inc",
+    "email": "sad.xprod@gmail.com",
+    "url": "https://agentnotifications.app"
+  },
+  "homepage": "https://agentnotifications.app",
+  "repository": "https://github.com/SaD-Inc/agent-notifications-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://agentnotifications.app/privacy",
+  "keywords": [
+    "notifications",
+    "alerts",
+    "paging",
+    "telegram",
+    "iphone",
+    "agents"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

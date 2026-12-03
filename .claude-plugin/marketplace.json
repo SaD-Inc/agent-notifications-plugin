@@ -1,0 +1,15 @@
+{
+  "name": "agent-notifications",
+  "description": "Let your AI reach you on iPhone or Telegram.",
+  "owner": {
+    "name": "SaD Inc",
+    "url": "https://agentnotifications.app"
+  },
+  "plugins": [
+    {
+      "name": "agent-notifications",
+      "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts ring until you answer.",
+      "source": "."
+    }
+  ]
+}
