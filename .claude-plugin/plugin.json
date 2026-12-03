@@ -9,6 +9,7 @@
     "url": "https://agentnotifications.app"
   },
   "homepage": "https://agentnotifications.app",
+  "documentationUrl": "https://agentnotifications.app",
   "repository": "https://github.com/SaD-Inc/agent-notifications-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://agentnotifications.app/privacy",
