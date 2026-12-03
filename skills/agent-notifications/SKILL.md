@@ -19,23 +19,30 @@ When the user asks to be notified later (when a task finishes, when something
 changes, when tickets appear), call `check_connection` **before** accepting
 the request. If `delivery_enabled` is `false`, give the user `setup_url` in
 one short sentence, wait until they say it is done, and call
-`check_connection` again before promising the message. Do not wait until the
-work finishes to discover that nothing can be delivered.
+`check_connection` again before promising the message. If they asked for a
+channel that `check_connection` says isn't connected, give them that channel's
+link the same way. Do not wait until the work finishes to discover that
+nothing can be delivered.
 
 ## Choose the tool
 
 - Call `check_connection` when the user wants to connect, authenticate, verify
   setup, or diagnose whether delivery is ready. It says where normal alerts go
-  and how urgent alerts ring. The user chooses that; you never pick a channel.
+  and how urgent alerts ring, and says which channel isn't connected yet.
 - Call `send_alert` only when the user has asked to be told or paged. Pass a
   short `title` (what happened), an optional `message` (what you saw, since
   when, the likely fix), the required `backlink_url`, and a `key` that names
-  the problem or message.
-- `urgency: "urgent"` rings the user's iPhone through Focus every few minutes
-  and adds Telegram after 5, until they acknowledge (a Telegram button or the
-  app) or an hour passes; then it stops as `unanswered`. Use it only when they asked to be
-  paged for this, or something they own is broken now and waiting makes it
-  worse. Never for "done", progress or questions that can wait: those are
+  the problem or message. Set `channel` (`telegram` or `iphone`) only when
+  the user asked for that channel; otherwise leave it out and the user's
+  default is used. If that channel isn't connected, nothing is sent and you
+  get its setup link: give it to the user. Never drop `channel` to send
+  elsewhere unless the user says so.
+- `urgency: "urgent"` rings the user's first channel every few minutes (the
+  iPhone app through Focus by default, or the `channel` they named) and adds
+  their other connected channel after 5, until they acknowledge (a Telegram
+  button or the app) or an hour passes; then it stops as `unanswered`. Use it
+  only when they asked to be paged for this, or something they own is broken
+  now and waiting makes it worse. Never for "done", progress or questions that can wait: those are
   `normal`.
 - A key names one problem. While its alert is open, sending the same key sends
   nothing new and returns the alert's state, so a check that runs every few
