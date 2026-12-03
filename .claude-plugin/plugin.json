@@ -2,7 +2,7 @@
   "name": "agent-notifications",
   "displayName": "Agent Notifications",
   "version": "1.0.0",
-  "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts ring until you answer.",
+  "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts keep ringing until you answer, for up to an hour.",
   "author": {
     "name": "Denys Churchyn",
     "email": "sad.xprod@gmail.com",
@@ -12,6 +12,8 @@
   "repository": "https://github.com/SaD-Inc/agent-notifications-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://agentnotifications.app/privacy",
+  "termsOfServiceUrl": "https://agentnotifications.app/terms",
+  "supportUrl": "https://agentnotifications.app/support",
   "keywords": [
     "notifications",
     "alerts",

@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "agent-notifications",
-      "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts ring until you answer.",
+      "description": "Your AI messages you on iPhone or Telegram when work is done, something changes or it needs you. Urgent alerts keep ringing until you answer, for up to an hour.",
       "source": "."
     }
   ]

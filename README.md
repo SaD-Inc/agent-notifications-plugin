@@ -2,7 +2,7 @@
 
 Let your AI reach you. Agent Notifications gives ChatGPT, Codex, Claude and Claude Code a way to
 message you on iPhone or Telegram when work is done, when something changes, or when it needs
-your decision. If something you own breaks, an urgent alert rings your phone until you answer.
+your decision. If something you own breaks, an urgent alert keeps ringing until you answer, for up to an hour.
 
 Ask in plain words:
 
