@@ -22,8 +22,9 @@ the Agent Notifications iPhone app, Telegram, or both. Setup takes about a minut
 
 ## What is in this plugin
 
-- `.mcp.json`: the hosted server, `https://agentnotifications.app/mcp`. It has four tools:
-  `check_connection`, `send_alert`, `check_alert` and `resolve_alert`.
+- `.mcp.json`: the hosted server, `https://agentnotifications.app/mcp`. It has six tools:
+  `check_connection`, `send_alert`, `check_alert`, `resolve_alert`, and for Telegram groups and
+  channels the person shares with others, `list_shared_chats` and `post_to_chat`.
 - `skills/agent-notifications`: when to send, how urgent to be, and how to handle setup.
 
 The plugin holds no code or secrets; sign-in is OAuth in your browser.
